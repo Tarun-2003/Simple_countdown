@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    background-color: blueviolet;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    
+}
+.inner-box{
+    background-color: white;
+    text-align: center;
+    padding: 20px 50px 
+}
+.counters{
+    display: flex;
+  
+    justify-content: space-between
+
+}
+.inner-counter{
+    margin-top: 20px;
+    background-color: brown;
+    padding: 0 6px ;
+    border: 2px solid ;
+    border-radius: 5px;
+    cursor: pointer;
+}
